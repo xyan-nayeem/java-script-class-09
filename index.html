@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Class #04</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+
+    <div class="max-w-[1320px] m-auto text-center">
+
+      <!-- mobile device  -->
+
+       <div class="toast toast-top toast-center" hidden id="ErrorBtn">
+  
+  <div class="alert bg-red-700 text-white ">
+    <span> Password Incorrect</span>
+  </div>
+</div>
+
+       <div class="toast toast-top toast-center" hidden id="SucceFull">
+  
+  <div class="alert bg-green-700 text-white">
+    <span> Password SucceFull</span>
+  </div>
+</div>
+
+      <div class="mockup-phone">
+        <div class="mockup-phone-camera"></div>
+        <div
+          class="mockup-phone-display text-white grid place-content-center bg-gray-800"
+        >
+          <!-- mobile content  -->
+           <div class="hero bg-gray-500 p-2 rounded-[20px]">
+  
+
+    <div class="card bg-gray-600 w-full max-w-sm shrink-0 shadow-2xl ">
+      <div class="card-body">
+        
+          <label  class="label ">Email</label>
+          <input type="email" class="input outline-0 text-black" placeholder="Number" id="email" />
+          <label class="label">Password</label>
+          <input type="password" class="input outline-0 text-black" placeholder="Password"  id="password"/>
+          
+          <button class="btn btn-neutral mt-4" id="loginBtn">Login</button>
+     
+      </div>
+    </div>
+  
+</div>
+          <!-- mobile content  -->
+        </div>
+      </div>
+         <!-- mobile device  -->
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
